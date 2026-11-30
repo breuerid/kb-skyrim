@@ -1,6 +1,4 @@
-# kb-skyrim
-Skyrim load order voor Steam Deck
-
+# Skyrim load order voor Steam Deck
 
 1.1 Game & Engine Altering
 1.2 Settings
