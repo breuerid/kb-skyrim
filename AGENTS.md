@@ -1,5 +1,7 @@
 # kb-skyrim
 
+All repository content, commit messages, issues and PRs are written in English.
+
 ## Agent skills
 
 - Issue tracker: GitHub Issues on breuerid/kb-skyrim, via `gh`. Read `docs/agents/issue-tracker.md` before any issue operation.

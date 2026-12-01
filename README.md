@@ -1,317 +1,317 @@
-# Skyrim load order voor Steam Deck
+# Skyrim load order for the Steam Deck
 
-Immersieve wereld met goede gameplay, voor korte sessies (± 1,5 uur) op de Steam Deck.
+An immersive world with good gameplay, for short sessions (about 1.5 hours) on the Steam Deck.
 
 ## Tools
 
 - Amethyst Mod Manager
 - Skyrim AE **1.7.99** · SKSE **2.3.1**
 
-> **Hoe de volgorde werkt in Amethyst:** het **hoogste prioriteitsnummer wint** bij conflicten.
-> Kijk naar de nummers, niet naar boven/onder op het scherm (dat hangt af van de sortering).
-> Groen plus = wint een conflict, rood min = verliest. Na elke wijziging: **Plug-ins sorteren**.
+> **How the order works in Amethyst:** the **highest priority number wins** a conflict.
+> Look at the numbers, not at top or bottom on the screen (that depends on the sort order).
+> Green plus = wins a conflict, red minus = loses. After every change: ***Plug-ins sorteren*** (Sort plugins).
 
 ---
 
-## Gouden regels
+## Golden rules
 
-1. **Elke SKSE-plugin eerst checken op 1.7.99.** Staat er alleen 1.6.1170 of 1.7.104? Niet installeren of wachten.
-2. **Een paar mods tegelijk** toevoegen, starten, pas dan verder. Bij een SKSE-melding staat de naam van de falende `.dll` erin.
-3. **Steam-updates:** Skyrim → Eigenschappen → Updates → *Alleen updaten als ik het spel start*. Na een update eerst SKSE en Engine Fixes bijwerken.
-4. **Geen ENB, Community Shaders, parallax, CPM-diepte of PBR** op de Deck. Kies 1K/2K-textures.
-5. **Nieuw spel** na het toevoegen van gameplay-, AI-, quest- of NPC-mods.
-6. **Testplekken:** een grot (Bleak Falls Barrow), Whiterun 's nachts, de Bannered Mare, en een bos met gras.
-7. **Framelimiet Deck:** 40 FPS (30 in zware plekken zoals een museum).
+1. **Check every SKSE plugin for 1.7.99 first.** Only 1.6.1170 or 1.7.104 listed? Don't install it, or wait.
+2. **Add a few mods at a time**, launch the game, and only then continue. An SKSE error message names the `.dll` that failed.
+3. **Steam updates:** Skyrim → Properties → Updates → *Only update this game when I launch it*. After an update, update SKSE and Engine Fixes first.
+4. **No ENB, Community Shaders, parallax, CPM depth or PBR** on the Deck. Choose 1K/2K textures.
+5. **Start a new game** after adding gameplay, AI, quest or NPC mods.
+6. **Test locations:** a cave (Bleak Falls Barrow), Whiterun at night, the Bannered Mare, and a forest with grass.
+7. **Deck frame limit:** 40 FPS (30 in heavy places such as a museum).
 
 ---
 
-## Lay-out
+## Layout
 
-Elke mod staat in een groep, en de groepen hebben een vaste nummering. Module 1 laadt als eerste (laagste prioriteit), module 9 als laatste en wint alles. In Amethyst heten de groepen zoals in de kolom *Naam in Amethyst*.
+Every mod sits in a group, and the groups have a fixed numbering. Module 1 loads first (lowest priority), module 9 loads last and wins everything. In Amethyst the groups are named as in the column *Name in Amethyst*.
 
-| Module | Groep | Naam in Amethyst | Wat hoort erin |
+| Module | Group | Name in Amethyst | What goes in it |
 |---|---|---|---|
-| **1. Fundament** | 1.1 | Game & Engine Altering | SKSE, Address Library, Engine Fixes, USSEP/UCCP, frameworks (SPID, KID, BOS, PapyrusUtil, SkyPatcher), bugfixes, UI-basis (SkyUI, I4) |
-| | 1.2 | Settings | Instel- en survivalsysteem-mods (Survival Mode Improved, Starfrost) |
-| **2. Karakter & verhaal** | 2.1 | Magic | Magie-overhauls (Mysticism) |
-| | 2.2 | Enchanting | Betoveren |
-| | 2.3 | Perks | Perk-overhauls (Adamant) |
-| | 2.4 | Quests | Questmods (Legacy of the Dragonborn) |
-| **3. Wereld & sfeer** | 3.1 | Core Graphics | Basis-modellen en -textures (SMIM, Skyland Bits and Bobs) |
-| | 3.2 | Bob Ross | Landschap: bergen, flora, gras, landschapstextures, wegen, water |
-| | 3.3 | Weather & Lighting | Weer, licht, vuur, rook |
-| | 3.4 | Audio | Geluid (eigen toevoeging) |
-| **4. Locaties** | 4.1 | Places | Steden, dorpen, nieuwe locaties |
-| | 4.2 | Player Homes | Spelerhuizen |
-| | 4.3 | Maps | Kaarten |
-| **5. Personages** | 5.1 | NPC | NPC-uiterlijk, dieren, wezens, draken |
-| | 5.2 | Followers | Volgers |
-| | 5.3 | Body & Beauty | Huid, haar, ogen, rassen (alleen vanilla lichaam) |
-| | 5.4 | Skeleton / Ragdoll | Skelet en ragdoll |
-| | 5.5 | Idles & Animations | Animaties |
-| **6. Uitrusting** | 6.1 | Weapons, Armor & Clothing | Wapens, harnassen, kleding |
-| | 6.2 | Gear & Equipment | Mantels, tassen, uitrusting (Winter Is Coming) |
-| **7. Gameplay** | 7.1 | Gameplay Tweaks & Systems | Gevechten en systemen (Smilodon) |
-| | 7.2 | Crafting | Crafting en koken (Gourmet, Crafting Categories) |
+| **1. Foundation** | 1.1 | Game & Engine Altering | SKSE, Address Library, Engine Fixes, USSEP/UCCP, frameworks (SPID, KID, BOS, PapyrusUtil, SkyPatcher), bug fixes, UI basics (SkyUI, I4) |
+| | 1.2 | Settings | Settings and survival system mods (Survival Mode Improved, Starfrost) |
+| **2. Character & story** | 2.1 | Magic | Magic overhauls (Mysticism) |
+| | 2.2 | Enchanting | Enchanting |
+| | 2.3 | Perks | Perk overhauls (Adamant) |
+| | 2.4 | Quests | Quest mods (Legacy of the Dragonborn) |
+| **3. World & atmosphere** | 3.1 | Core Graphics | Base models and textures (SMIM, Skyland Bits and Bobs) |
+| | 3.2 | Bob Ross | Landscape: mountains, flora, grass, landscape textures, roads, water |
+| | 3.3 | Weather & Lighting | Weather, light, fire, smoke |
+| | 3.4 | Audio | Sound (our own addition) |
+| **4. Locations** | 4.1 | Places | Cities, villages, new locations |
+| | 4.2 | Player Homes | Player homes |
+| | 4.3 | Maps | Maps |
+| **5. Characters** | 5.1 | NPC | NPC appearance, animals, creatures, dragons |
+| | 5.2 | Followers | Followers |
+| | 5.3 | Body & Beauty | Skin, hair, eyes, races (vanilla body only) |
+| | 5.4 | Skeleton / Ragdoll | Skeleton and ragdoll |
+| | 5.5 | Idles & Animations | Animations |
+| **6. Equipment** | 6.1 | Weapons, Armor & Clothing | Weapons, armor, clothing |
+| | 6.2 | Gear & Equipment | Cloaks, bags, gear (Winter Is Coming) |
+| **7. Gameplay** | 7.1 | Gameplay Tweaks & Systems | Combat and systems (Smilodon) |
+| | 7.2 | Crafting | Crafting and cooking (Gourmet, Crafting Categories) |
 | | 7.3 | Alternate Start | Alternate Start |
-| **8. AI & dialoog** | 8.1 | AI | AI-overhauls (Immersive Citizens) |
-| | 8.2 | Dialogue & Conversations | Dialoogmods |
-| **9. Patches** | 9 | Patches | Alle compatibiliteitspatches, altijd als laatste |
+| **8. AI & dialogue** | 8.1 | AI | AI overhauls (Immersive Citizens) |
+| | 8.2 | Dialogue & Conversations | Dialogue mods |
+| **9. Patches** | 9 | Patches | All compatibility patches, always last |
 
-### Vuistregels
+### Rules of thumb
 
-- Een patch hoort in 9, ook als hij bij een mod uit een andere module hoort. Zo wint hij altijd.
-- Een NPC-overhaul (of de patch ervoor) moet na de AI-mods laden, anders krijgen NPC's zwarte gezichten. Zet die patch daarom in 9.
-- Een mod zonder groep in Amethyst wijst op een vergeten stap: ken altijd een groep toe.
+- A patch goes in 9, even when it belongs to a mod from another module. That way it always wins.
+- An NPC overhaul (or its patch) must load after the AI mods, otherwise NPCs get black faces. So put that patch in 9.
+- A mod without a group in Amethyst points to a forgotten step: always assign a group.
 
-### Bron
+### Source
 
-De indeling volgt *The Ancient Gamer's Modular Load Order Framework for Skyrim on Xbox*, met drie aanpassingen voor de Steam Deck:
+The layout follows *The Ancient Gamer's Modular Load Order Framework for Skyrim on Xbox*, with three changes for the Steam Deck:
 
-- De cheatmodule uit het origineel vervalt, dus module 8 begint bij AI (8.1).
-- 3.4 Audio is een eigen toevoeging.
-- Weapons, Armor en Clothing zijn samengevoegd tot één groep (6.1). Gear & Equipment blijft apart (6.2).
+- The cheat module from the original is dropped, so module 8 starts at AI (8.1).
+- 3.4 Audio is our own addition.
+- Weapons, Armor and Clothing are merged into one group (6.1). Gear & Equipment stays separate (6.2).
 
 ---
 
 ## 1.1 Game & Engine Altering
 
-| Mod | Versie | Keuzes / opmerkingen |
+| Mod | Version | Choices / notes |
 |---|---|---|
 | Skyrim Script Extender (SKSE64) Steam | 2.3.1 | |
-| Address Library All in One | v13 (t/m 1.7.104.0) | Offsets-bestanden niet nodig |
-| Engine Fixes beta for Skyrim AE 1.7.99 | 7.0.21 | Preloader (deel 2) is voor 1.7.99 **niet** nodig → `[Root_Folder]` blijft leeg |
+| Address Library All in One | v13 (up to 1.7.104.0) | Offsets files not needed |
+| Engine Fixes beta for Skyrim AE 1.7.99 | 7.0.21 | The preloader (part 2) is **not** needed for 1.7.99 → `[Root_Folder]` stays empty |
 | Unofficial Skyrim Special Edition Patch | 4.3.9c | |
-| Unofficial Creation Club Content Patch | 8.5 | Na USSEP |
+| Unofficial Creation Club Content Patch | 8.5 | After USSEP |
 | Spell Perk Item Distributor (SPID) | 7.3.3 | Framework |
 | Keyword Item Distributor (KID) | 4.1.0 | Framework |
 | Base Object Swapper | 3.5.0 | Framework |
 | PapyrusUtil AE SE | 4.8 | Framework |
 | SkyPatcher | 8.0.1 | Framework |
-| Bug Fixes SSE | 10 (voor 1.7.99.0 en later) | |
-| powerofthree's Tweaks | 1.18.0 | Standaard-ini |
-| SkyUI | 6.11 | Nodig voor MCM-menu's, Crafting Categories en I4. Bij handelaars met de controller: **Switch Tab** instellen via MCM > SkyUI > Controls |
-| Inventory Interface Information Injector (I4) | 1.1.1 | UI; vereist SkyUI |
+| Bug Fixes SSE | 10 (for 1.7.99.0 and later) | |
+| powerofthree's Tweaks | 1.18.0 | Default ini |
+| SkyUI | 6.11 | Needed for MCM menus, Crafting Categories and I4. For merchants with the controller: set **Switch Tab** via MCM > SkyUI > Controls |
+| Inventory Interface Information Injector (I4) | 1.1.1 | UI; requires SkyUI |
 
 ## 1.2 Settings
 
-| Mod | Versie | Keuzes / opmerkingen |
+| Mod | Version | Choices / notes |
 |---|---|---|
-| Survival Mode Improved SKSE | 1.7.0 | Op de Creation *Survival Mode*; mild afstellen in het menu |
-| Starfrost – A Survival Overhaul | 2.0.0 | Simonrim-survivaloverhaul voor de Creation *Survival Mode*, naast Survival Mode Improved |
+| Survival Mode Improved SKSE | 1.7.0 | On top of the Creation *Survival Mode*; tune it mild in the menu |
+| Starfrost – A Survival Overhaul | 2.0.0 | Simonrim survival overhaul for the Creation *Survival Mode*, alongside Survival Mode Improved |
 
 ---
 
 ## 2.1 Magic
 
-| Mod | Versie | Keuzes / opmerkingen |
+| Mod | Version | Choices / notes |
 |---|---|---|
-| Mysticism – A Magic Overhaul | 2.5.0 | Main + **Survival Spells Addon**. Geen Jump Spells, geen Ordinator-patch. Slower Spell Unlocks = smaak |
+| Mysticism – A Magic Overhaul | 2.5.0 | Main + **Survival Spells Addon**. No Jump Spells, no Ordinator patch. Slower Spell Unlocks = to taste |
 
 ## 2.2 Enchanting
 
-_(nog leeg)_
+_(still empty)_
 
 ## 2.3 Perks
 
-| Mod | Versie | Keuzes / opmerkingen |
+| Mod | Version | Choices / notes |
 |---|---|---|
-| Adamant – A Perk Overhaul | 6.0.4 | Main + **Crossbow Addon**, **Smithing Addon**, **Simonrim Attack Speed Fix**, **Saints and Seducers Smithing Fix**. **Geen** Blade & Blunt Integration, **geen** Scrambled Bugs Settings. Melding over Scrambled Bugs: *Negeren* |
+| Adamant – A Perk Overhaul | 6.0.4 | Main + **Crossbow Addon**, **Smithing Addon**, **Simonrim Attack Speed Fix**, **Saints and Seducers Smithing Fix**. **No** Blade & Blunt Integration, **no** Scrambled Bugs Settings. Message about Scrambled Bugs: *Negeren* (Ignore) |
 
 ## 2.4 Quests
 
-| Mod | Versie | Keuzes / opmerkingen |
+| Mod | Version | Choices / notes |
 |---|---|---|
-| Legacy of the Dragonborn | 6.11.0 | Nieuw spel vereist. FPS in het museum testen |
+| Legacy of the Dragonborn | 6.11.0 | Requires a new game. Test the FPS in the museum |
 
 ---
 
 ## 3.1 Core Graphics
 
-| Mod | Versie | Keuzes / opmerkingen |
+| Mod | Version | Choices / notes |
 |---|---|---|
-| SMIM SE | 2-08 | **Lite (Same as XBox One Lite)**. Geen Farming CC-patch tenzij je die Creation hebt |
+| SMIM SE | 2-08 | **Lite (Same as XBox One Lite)**. No Farming CC patch unless you own that Creation |
 | Skyland Bits and Bobs – Performance | 1.91 | |
 
 ## 3.2 Bob Ross
 
-Landschap. Volgorde van laag naar hoog (hoogste wint):
+Landscape. Order from low to high (highest wins):
 
-| Mod | Versie | Keuzes / opmerkingen |
+| Mod | Version | Choices / notes |
 |---|---|---|
-| Majestic Mountains Darkside | 4.02 | **AE version**, Moss Rocks **ESL**, **geen** Effect Meshes, Sun Direction **North** |
-| Skyrim Flora Overhaul | 2.74a | Bij FPS-problemen: `iMinGrassSize` hoger (60–80) in `skyrim flora overhaul.ini`. Geen tweede grasmod |
+| Majestic Mountains Darkside | 4.02 | **AE version**, Moss Rocks **ESL**, **no** Effect Meshes, Sun Direction **North** |
+| Skyrim Flora Overhaul | 2.74a | With FPS problems: raise `iMinGrassSize` (60–80) in `skyrim flora overhaul.ini`. No second grass mod |
 | Landscape Fixes For Grass Mods | 5.9 | |
-| Skyland AIO 1k | 4.32 | Blended Roads **Yes** + SMIM-patch **Yes**, Snowy **Stone** Roads, Dirt Roads **No**, Mountains **Majestic Mountain Dark**, alle steden aan behalve Windhelm Donor Wall, Towns **Grey**, forts/ruïnes/boten/tenten/ramen **Yes**, alle mod-addons **uit**, road signs + lanterns **Yes**, waterkleur **geen**, Night Skies **None** (Azurite heeft eigen sterren). **Geen** Complex Parallax |
-| YXZ Diversity Blended Roads Redone | v1.0 | **CPM – 1K** (geen PBR). Main roads **Default**, Reach roads **Moss Stone**. Na Skyland. Glimmen de wegen raar → uitzetten |
-| Water for ENB | 2.21 | Style **Nordic Blue** (geen Shades of Skyrim), **2K**, LOD **Default**, watervallen **Transparent / 2K / No Parallax**, extra opties uit. **Moet winnen** (hoogste in deze groep) |
+| Skyland AIO 1k | 4.32 | Blended Roads **Yes** + SMIM patch **Yes**, Snowy **Stone** Roads, Dirt Roads **No**, Mountains **Majestic Mountain Dark**, all cities on except Windhelm Donor Wall, Towns **Grey**, forts/ruins/boats/tents/windows **Yes**, all mod add-ons **off**, road signs + lanterns **Yes**, water color **none**, Night Skies **None** (Azurite has its own stars). **No** Complex Parallax |
+| YXZ Diversity Blended Roads Redone | v1.0 | **CPM – 1K** (no PBR). Main roads **Default**, Reach roads **Moss Stone**. After Skyland. If the roads shine oddly → turn it off |
+| Water for ENB | 2.21 | Style **Nordic Blue** (no Shades of Skyrim), **2K**, LOD **Default**, waterfalls **Transparent / 2K / No Parallax**, extra options off. **Must win** (highest in this group) |
 
 ## 3.3 Weather & Lighting
 
-| Mod | Versie | Keuzes / opmerkingen |
+| Mod | Version | Choices / notes |
 |---|---|---|
-| Azurite Weathers III | 3.35 | Gewone versie (niet *Enhanced/CS*). Helderheid interieurs/nachten in-game via de Azurite-power |
-| Relighting Skyrim SE | 3.1 | Alleen hoofdbestand (Window Shadows-versie bewust overgeslagen voor FPS) |
-| Cathedral – Luminosity | 4.2 | Alleen **Cathedral – Luminosity v4.2** |
+| Azurite Weathers III | 3.35 | Regular version (not *Enhanced/CS*). Brightness of interiors and nights in-game via the Azurite power |
+| Relighting Skyrim SE | 3.1 | Main file only (Window Shadows version skipped on purpose, for FPS) |
+| Cathedral – Luminosity | 4.2 | Only **Cathedral – Luminosity v4.2** |
 | Smoking Torches and Candles | 1.76 | **Subtle**, **Optimized**, **ESPFE** |
-| Embers XD 1K | 3.3.0 | Flames **Embers HD**, Particle Lights **None**, **Standard (Master + ESP)**, add-ons Fire Magick/Forges/Torches/Lava **aan**, Less Flying Embers, Minimize Light Leaks, Reduced Fake Glow, Solitude Braziers, Subtle Smoke. Patches: **Smoking Torches And Candles**, **Survival Mode Improved** (+ Survival Mode). Na STAC |
+| Embers XD 1K | 3.3.0 | Flames **Embers HD**, Particle Lights **None**, **Standard (Master + ESP)**, add-ons Fire Magick/Forges/Torches/Lava **on**, Less Flying Embers, Minimize Light Leaks, Reduced Fake Glow, Solitude Braziers, Subtle Smoke. Patches: **Smoking Torches And Candles**, **Survival Mode Improved** (+ Survival Mode). After STAC |
 
 ## 3.4 Audio
 
-| Mod | Versie | Keuzes / opmerkingen |
+| Mod | Version | Choices / notes |
 |---|---|---|
-| Audio Overhaul for Skyrim | **3.4.4 (Non-SKSE)** | 4.1.3 vereist Sound Record Distributor, die faalde op 1.7.99. Melding over SRD: *Negeren*. Geen addon-patches |
-| Immersive Sounds Compendium | 3.0 | Weapon Impact **Less Intense + Instant Impacts**, Unarmed default, Draw/Sheathe **Smooth Equip**, Bow **Realistic – No Twang**, Pull default, Arrow Impact **Less Intense**, Smooth Weapon Swings + Silent Arrow Loop **aan**, geen Extra Gory Killmoves, Demonic Draugr/Well-Mannered Wolves/Sensible Storm Atronachs **aan**, Nirnroot **Vanilla**, Silent Weapon Enchants + Silent Left Hand **aan**, Dungeon Ambiance **uit** |
-| Audio Overhaul – Immersive Sounds Integration | 1.1.0 | Gemaakt voor AOS 4.x; klinkt iets raar → uitzetten |
+| Audio Overhaul for Skyrim | **3.4.4 (Non-SKSE)** | 4.1.3 requires Sound Record Distributor, which failed on 1.7.99. Message about SRD: *Negeren* (Ignore). No add-on patches |
+| Immersive Sounds Compendium | 3.0 | Weapon Impact **Less Intense + Instant Impacts**, Unarmed default, Draw/Sheathe **Smooth Equip**, Bow **Realistic – No Twang**, Pull default, Arrow Impact **Less Intense**, Smooth Weapon Swings + Silent Arrow Loop **on**, no Extra Gory Killmoves, Demonic Draugr/Well-Mannered Wolves/Sensible Storm Atronachs **on**, Nirnroot **Vanilla**, Silent Weapon Enchants + Silent Left Hand **on**, Dungeon Ambiance **off** |
+| Audio Overhaul – Immersive Sounds Integration | 1.1.0 | Made for AOS 4.x; if it sounds a bit odd → turn it off |
 
 ---
 
 ## 4.1 Places
 
-_(nog leeg)_
+_(still empty)_
 
 ## 4.2 Player Homes
 
-_(nog leeg)_
+_(still empty)_
 
 ## 4.3 Maps
 
-_(nog leeg)_
+_(still empty)_
 
 ---
 
 ## 5.1 NPC
 
-| Mod | Versie | Keuzes / opmerkingen |
+| Mod | Version | Choices / notes |
 |---|---|---|
 | Bellyaches Animal and Creature Pack SSE | 1.2 | **Default Replacement** |
-| BellyAches HD Dragon Replacer | 1.4 | Niet het 8K/4K-pakket |
+| BellyAches HD Dragon Replacer | 1.4 | Not the 8K/4K package |
 
 ## 5.2 Followers
 
-_(nog leeg)_
+_(still empty)_
 
 ## 5.3 Body & Beauty
 
-Alleen textures voor het **vanilla lichaam** (geen CBBE/3BA/BodySlide/HDT).
+Textures for the **vanilla body** only (no CBBE/3BA/BodySlide/HDT).
 
-| Mod | Versie | Keuzes / opmerkingen |
+| Mod | Version | Choices / notes |
 |---|---|---|
 | Superior Lore-Friendly Hair | N/A | **Rough**, **Performance (1K)** |
-| The Eyes of Beauty SSE | 1.2.1 | Optie die de vanilla-ogen vervangt |
-| Argonian Retexture SE | 1.0 | Nu 4K → **liever 1K/2K** |
+| The Eyes of Beauty SSE | 1.2.1 | The option that replaces the vanilla eyes |
+| Argonian Retexture SE | 1.0 | Currently 4K → **1K/2K preferred** |
 | CoverKhajiits | 1.3 | **2K** |
 | Simply Skin – Female | 2.3 | |
 | Simply Skin – Male | 2.1 | |
 
 ## 5.4 Skeleton / Ragdoll
 
-_(nog leeg)_
+_(still empty)_
 
 ## 5.5 Idles & Animations
 
-_(nog leeg)_
+_(still empty)_
 
 ---
 
 ## 6.1 Weapons, Armor & Clothing
 
-Volgorde van laag naar hoog:
+Order from low to high:
 
-| Mod | Versie | Keuzes / opmerkingen |
+| Mod | Version | Choices / notes |
 |---|---|---|
-| Cathedral Armory | 3.21 | Inclusief CC-content waar mogelijk |
-| Sleeves of Skyrim | 1.1 | Mouwen voor winterrealisme |
-| Unique Armors and Weapons Retexture SE (Xavbio) | 1.4.0 | **Half Res**, alle vanilla + **Install Everything** CC, Savior's Hide **Black** + **Pants and Sleeves – Cubemaps**, geen Open Helmets-patch, geen mod-addons |
-| Realistic Armor Overhaul | 5.3.3 (2K) | Stormcloaks/Imperials realistischer |
-| Rustic Clothing SE | 3.0 (2K-1K) | **Laatste** in de groep, zodat kleding van Rustic wint |
+| Cathedral Armory | 3.21 | Including CC content where possible |
+| Sleeves of Skyrim | 1.1 | Sleeves for winter realism |
+| Unique Armors and Weapons Retexture SE (Xavbio) | 1.4.0 | **Half Res**, all vanilla + **Install Everything** CC, Savior's Hide **Black** + **Pants and Sleeves – Cubemaps**, no Open Helmets patch, no mod add-ons |
+| Realistic Armor Overhaul | 5.3.3 (2K) | More realistic Stormcloaks and Imperials |
+| Rustic Clothing SE | 3.0 (2K-1K) | **Last** in the group, so that clothing from Rustic wins |
 
 ## 6.2 Gear & Equipment
 
-_(nog leeg)_ Gepland: Winter Is Coming (zie de wensenlijst).
+_(still empty)_ Planned: Winter Is Coming (see the wish list).
 
 ---
 
 ## 7.1 Gameplay Tweaks & Systems
 
-| Mod | Versie | Keuzes / opmerkingen |
+| Mod | Version | Choices / notes |
 |---|---|---|
-| Smilodon – Combat of Skyrim | 2.00SSE | Casual, dicht bij vanilla. Niet samen met Blade & Blunt/Wildcat |
+| Smilodon – Combat of Skyrim | 2.00SSE | Casual, close to vanilla. Not together with Blade & Blunt/Wildcat |
 
 ## 7.2 Crafting
 
-| Mod | Versie | Keuzes / opmerkingen |
+| Mod | Version | Choices / notes |
 |---|---|---|
-| Gourmet – A Cooking Overhaul | 1.2.0 | Koken |
-| Crafting Categories for SkyUI | 1.2.0 | Categorieën in de craftingmenu's; vereist SkyUI |
+| Gourmet – A Cooking Overhaul | 1.2.0 | Cooking |
+| Crafting Categories for SkyUI | 1.2.0 | Categories in the crafting menus; requires SkyUI |
 
 ## 7.3 Alternate Start
 
-| Mod | Versie | Keuzes / opmerkingen |
+| Mod | Version | Choices / notes |
 |---|---|---|
-| Alternate Start – Live Another Life | 4.2.6a | Nieuw spel vereist |
+| Alternate Start – Live Another Life | 4.2.6a | Requires a new game |
 
 ---
 
 ## 8.1 AI
 
-| Mod | Versie | Keuzes / opmerkingen |
+| Mod | Version | Choices / notes |
 |---|---|---|
-| Immersive Citizens – AI Overhaul AE | 0.4.0.2 | Een NPC-overhaul (of patch) moet hierna laden, anders zwarte gezichten |
+| Immersive Citizens – AI Overhaul AE | 0.4.0.2 | An NPC overhaul (or patch) must load after this, otherwise black faces |
 
 ## 8.2 Dialogue & Conversations
 
-_(nog leeg)_
+_(still empty)_
 
 ---
 
 ## 9 Patches
 
-| Mod | Versie | Keuzes / opmerkingen |
+| Mod | Version | Choices / notes |
 |---|---|---|
-| Deck Name Fix | 0.3.2 | Lost het naamveld bij karaktercreatie op |
-| Static Mesh Improvement Mod Patch (Relighting Skyrim) | 3.0 | Wint van SMIM |
-| Cathedral Armory Patch (Sleeves of Skyrim) | 1 | Wint van Cathedral Armory en Sleeves |
-| Legacy of the Dragonborn Patches (Official) | 6.10.10 | Officiële patches voor Legacy |
+| Deck Name Fix | 0.3.2 | Fixes the name field during character creation |
+| Static Mesh Improvement Mod Patch (Relighting Skyrim) | 3.0 | Wins over SMIM |
+| Cathedral Armory Patch (Sleeves of Skyrim) | 1 | Wins over Cathedral Armory and Sleeves |
+| Legacy of the Dragonborn Patches (Official) | 6.10.10 | Official patches for Legacy |
 
 ---
 
-## Bewust niet gebruikt
+## Deliberately not used
 
-| Mod | Reden |
+| Mod | Reason |
 |---|---|
-| Sound Record Distributor / AOS 4.x | Faalde bij laden op 1.7.99. Opnieuw proberen na een update |
-| Crash Logger | Niet compatibel met 1.7.99 |
-| Scrambled Bugs | Nog geen 1.7.99-versie. Later toevoegen (dan Adamant opnieuw met *Scrambled Bugs Settings*) |
-| Blade & Blunt | Te veel SKSE-vereisten die niet allemaal 1.7.99 ondersteunen |
-| Lux, ELFX, RLO | Lux is voor ENB, ELFX niet meer onderhouden, RLO botst met Azurite |
-| Window Shadows (RT) | FPS; flikkert met de volledige Relighting |
-| ENB, Community Shaders, parallax, PBR | Te zwaar voor de Deck |
-| DynDOLOD | Te zwaar en complex |
-| Skyrim Souls | Menu's moeten kunnen pauzeren (kinderen 🙂) |
-| Fluffworks, 4K/8K-pakketten | FPS |
-| WSCO / WICO | Verouderd, UNP, veel patches |
-| High Poly Head-NPC-overhauls (Bijin, Pandorable, HPNPC) | Zwaar, extra vereisten |
-| Book of Silence | Dekt de CC-content niet |
+| Sound Record Distributor / AOS 4.x | Failed to load on 1.7.99. Try again after an update |
+| Crash Logger | Not compatible with 1.7.99 |
+| Scrambled Bugs | No 1.7.99 version yet. Add later (then reinstall Adamant with *Scrambled Bugs Settings*) |
+| Blade & Blunt | Too many SKSE requirements that don't all support 1.7.99 |
+| Lux, ELFX, RLO | Lux is for ENB, ELFX is no longer maintained, RLO clashes with Azurite |
+| Window Shadows (RT) | FPS; flickers with the full Relighting |
+| ENB, Community Shaders, parallax, PBR | Too heavy for the Deck |
+| DynDOLOD | Too heavy and complex |
+| Skyrim Souls | Menus must be able to pause the game (kids 🙂) |
+| Fluffworks, 4K/8K packages | FPS |
+| WSCO / WICO | Outdated, UNP, many patches |
+| High Poly Head NPC overhauls (Bijin, Pandorable, HPNPC) | Heavy, extra requirements |
+| Book of Silence | Doesn't cover the CC content |
 
 ---
 
-## Wensenlijst (volgorde)
+## Wish list (in order)
 
-1. **Winter Is Coming – Cloaks** (6.2) + *Detailed NPCs – Winter is Coming for NPCs (SPID)*. Check een Survival Mode-patch voor warmte
-2. **Wheeler** en **Quick Light** (controller-gemak)
-3. **Wait Your Turn**, **Wet and Cold** (of SPID-alternatief)
-4. Lichte animaties: **Animated Eating**, **Immersive Animated Looting**
-5. NPC-uiterlijk als laatste: Jarls-overhaul, **Modpocalypse NPCs v1** of **Northbourne**, later **RS Children**
+1. **Winter Is Coming – Cloaks** (6.2) + *Detailed NPCs – Winter is Coming for NPCs (SPID)*. Check for a Survival Mode patch for warmth
+2. **Wheeler** and **Quick Light** (controller convenience)
+3. **Wait Your Turn**, **Wet and Cold** (or a SPID alternative)
+4. Light animations: **Animated Eating**, **Immersive Animated Looting**
+5. NPC appearance last: a Jarls overhaul, **Modpocalypse NPCs v1** or **Northbourne**, later **RS Children**
 6. Could-haves: Player Spell Lighting, TB's Improved Dust Particles (512), Awesome Artifacts, Cutting Room Floor
-7. Zodra 1.7.99 ondersteund: Crash Logger, Scrambled Bugs, SRD + AOS 4.1.3
+7. Once 1.7.99 is supported: Crash Logger, Scrambled Bugs, SRD + AOS 4.1.3
 
 ---
 
-## Aandachtspunten
+## Open points
 
-Nog niet opgelost, alleen genoteerd:
+Not solved yet, only noted:
 
-1. **Survival Mode Improved** verliest conflicten (rood min in Amethyst), waarschijnlijk van Starfrost. Nagaan of beide mods samen bedoeld zijn.
-2. **Realistic Armor Overhaul 2K** (5.3.3) toont een gele waarschuwing in Amethyst. De melding nog nalezen.
-3. **Argonian Retexture** is nog 4K; advies is 1K of 2K.
+1. **Survival Mode Improved** loses conflicts (red minus in Amethyst), probably to Starfrost. Check whether the two mods are meant to be used together.
+2. **Realistic Armor Overhaul 2K** (5.3.3) shows a yellow warning in Amethyst. Still need to read the message.
+3. **Argonian Retexture** is still 4K; the advice is 1K or 2K.
