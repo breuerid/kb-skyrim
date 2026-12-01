@@ -40,7 +40,6 @@ Immersieve wereld met goede gameplay, voor korte sessies (± 1,5 uur) op de Stea
 | PapyrusUtil AE SE | 4.8 | Framework |
 | Bug Fixes SSE | versie voor 1.7.99 | |
 | powerofthree's Tweaks | 1.18.0 | Standaard-ini |
-| SkyUI | 6.11 | |
 | Deck Name Fix | | Lost het naamveld bij karaktercreatie op |
 | ~~Crash Logger~~ | 1.27.0 | **Uit**: werkt niet met 1.7.99. Alternatief: Trainwreck (eerst checken) |
 
@@ -221,6 +220,7 @@ _(gepland: Legacy of the Dragonborn – Patch Central, altijd als laatste)_
 | WSCO / WICO | Verouderd, UNP, veel patches |
 | High Poly Head-NPC-overhauls (Bijin, Pandorable, HPNPC) | Zwaar, extra vereisten |
 | Book of Silence | Dekt de CC-content niet |
+| SkyUI | Met de controller niet te wisselen naar eigen inventaris bij handelaars. Let op: zonder SkyUI geen MCM-instelmenu's; anders evt. de *light*-versie (alleen MCM) |
 
 ---
 
