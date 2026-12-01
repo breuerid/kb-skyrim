@@ -38,16 +38,18 @@ Immersieve wereld met goede gameplay, voor korte sessies (± 1,5 uur) op de Stea
 | Keyword Item Distributor (KID) | 4.1.0 | Framework |
 | Base Object Swapper | 3.5.0 | Framework |
 | PapyrusUtil AE SE | 4.8 | Framework |
-| Bug Fixes SSE | versie voor 1.7.99 | |
+| SkyPatcher | 8.0.1 | Framework |
+| Bug Fixes SSE | 10 (voor 1.7.99.0 en later) | |
 | powerofthree's Tweaks | 1.18.0 | Standaard-ini |
-| Deck Name Fix | | Lost het naamveld bij karaktercreatie op |
-| ~~Crash Logger~~ | 1.27.0 | **Uit**: werkt niet met 1.7.99. Alternatief: Trainwreck (eerst checken) |
+| SkyUI | 6.11 | Nodig voor MCM-menu's, Crafting Categories en I4. Bij handelaars met de controller: **Switch Tab** instellen via MCM > SkyUI > Controls |
+| Inventory Interface Information Injector (I4) | 1.1.1 | UI; vereist SkyUI |
 
 ## 1.2 Settings
 
 | Mod | Versie | Keuzes / opmerkingen |
 |---|---|---|
 | Survival Mode Improved SKSE | 1.7.0 | Op de Creation *Survival Mode*; mild afstellen in het menu |
+| Starfrost – A Survival Overhaul | 2.0.0 | Simonrim-survivaloverhaul voor de Creation *Survival Mode*, naast Survival Mode Improved |
 
 ## 2.1 Magic
 
@@ -67,7 +69,9 @@ _(nog leeg)_
 
 ## 2.4 Quests
 
-_(gepland: Legacy of the Dragonborn, zie wensenlijst)_
+| Mod | Versie | Keuzes / opmerkingen |
+|---|---|---|
+| Legacy of the Dragonborn | 6.11.0 | Nieuw spel vereist. FPS in het museum testen |
 
 ---
 
@@ -97,7 +101,6 @@ Volgorde van laag naar hoog (hoogste wint):
 |---|---|---|
 | Azurite Weathers III | 3.35 | Gewone versie (niet *Enhanced/CS*). Helderheid interieurs/nachten in-game via de Azurite-power |
 | Relighting Skyrim SE | 3.1 | Alleen hoofdbestand (Window Shadows-versie bewust overgeslagen voor FPS) |
-| Static Mesh Improvement Mod Patch (Relighting) | 3.0 | Direct na Relighting |
 | Cathedral – Luminosity | 4.2 | Alleen **Cathedral – Luminosity v4.2** |
 | Smoking Torches and Candles | 1.76 | **Subtle**, **Optimized**, **ESPFE** |
 | Embers XD 1K | 3.3.0 | Flames **Embers HD**, Particle Lights **None**, **Standard (Master + ESP)**, add-ons Fire Magick/Forges/Torches/Lava **aan**, Less Flying Embers, Minimize Light Leaks, Reduced Fake Glow, Solitude Braziers, Subtle Smoke. Patches: **Smoking Torches And Candles**, **Survival Mode Improved** (+ Survival Mode). Na STAC |
@@ -135,7 +138,7 @@ Alleen textures voor het **vanilla lichaam** (geen CBBE/3BA/BodySlide/HDT).
 
 | Mod | Versie | Keuzes / opmerkingen |
 |---|---|---|
-| Superior Lore-Friendly Hair | | **Rough**, **Performance (1K)** |
+| Superior Lore-Friendly Hair | N/A | **Rough**, **Performance (1K)** |
 | The Eyes of Beauty SSE | 1.2.1 | Optie die de vanilla-ogen vervangt |
 | Argonian Retexture SE | 1.0 | Nu 4K → **liever 1K/2K** |
 | CoverKhajiits | 1.3 | **2K** |
@@ -156,9 +159,8 @@ Volgorde van laag naar hoog:
 |---|---|---|
 | Cathedral Armory | 3.21 | Inclusief CC-content waar mogelijk |
 | Sleeves of Skyrim | 1.1 | Mouwen voor winterrealisme |
-| Cathedral Armory Patch (voor Sleeves) | 1 | Direct na Sleeves |
 | Unique Armors and Weapons Retexture SE (Xavbio) | 1.4.0 | **Half Res**, alle vanilla + **Install Everything** CC, Savior's Hide **Black** + **Pants and Sleeves – Cubemaps**, geen Open Helmets-patch, geen mod-addons |
-| Realistic Armor Overhaul | 2K | Stormcloaks/Imperials realistischer |
+| Realistic Armor Overhaul | 5.3.3 (2K) | Stormcloaks/Imperials realistischer |
 | Rustic Clothing SE | 3.0 (2K-1K) | **Laatste** in de groep, zodat kleding van Rustic wint |
 
 ## 6.2 Gear & Equipment
@@ -171,11 +173,14 @@ _(gepland: Winter Is Coming)_
 
 | Mod | Versie | Keuzes / opmerkingen |
 |---|---|---|
-| Smilodon – Combat of Skyrim | | Casual, dicht bij vanilla. Niet samen met Blade & Blunt/Wildcat |
+| Smilodon – Combat of Skyrim | 2.00SSE | Casual, dicht bij vanilla. Niet samen met Blade & Blunt/Wildcat |
 
 ## 7.2 Crafting
 
-_(nog leeg)_
+| Mod | Versie | Keuzes / opmerkingen |
+|---|---|---|
+| Gourmet – A Cooking Overhaul | 1.2.0 | Koken |
+| Crafting Categories for SkyUI | 1.2.0 | Categorieën in de craftingmenu's; vereist SkyUI |
 
 ## 7.3 Alternate Start
 
@@ -199,7 +204,12 @@ _(nog leeg)_
 
 ## 9. Patches
 
-_(gepland: Legacy of the Dragonborn – Patch Central, altijd als laatste)_
+| Mod | Versie | Keuzes / opmerkingen |
+|---|---|---|
+| Deck Name Fix | 0.3.2 | Lost het naamveld bij karaktercreatie op |
+| Static Mesh Improvement Mod Patch (Relighting Skyrim) | 3.0 | Wint van SMIM |
+| Cathedral Armory Patch (Sleeves of Skyrim) | 1 | Wint van Cathedral Armory en Sleeves |
+| Legacy of the Dragonborn Patches (Official) | 6.10.10 | Officiële patches voor Legacy |
 
 ---
 
@@ -220,17 +230,25 @@ _(gepland: Legacy of the Dragonborn – Patch Central, altijd als laatste)_
 | WSCO / WICO | Verouderd, UNP, veel patches |
 | High Poly Head-NPC-overhauls (Bijin, Pandorable, HPNPC) | Zwaar, extra vereisten |
 | Book of Silence | Dekt de CC-content niet |
-| SkyUI | Met de controller niet te wisselen naar eigen inventaris bij handelaars. Let op: zonder SkyUI geen MCM-instelmenu's; anders evt. de *light*-versie (alleen MCM) |
 
 ---
 
 ## Wensenlijst (volgorde)
 
 1. **Winter Is Coming – Cloaks** (6.2) + *Detailed NPCs – Winter is Coming for NPCs (SPID)*. Check een Survival Mode-patch voor warmte
-2. **Legacy of the Dragonborn** (2.4) + **Patch Central** (9) + performance/potato-textures. Eerst alle vereisten op 1.7.99 checken; nieuw spel
-3. **Wheeler** en **Quick Light** (controller-gemak)
-4. **Wait Your Turn**, **Wet and Cold** (of SPID-alternatief)
-5. Lichte animaties: **Animated Eating**, **Immersive Animated Looting**
-6. NPC-uiterlijk als laatste: Jarls-overhaul, **Modpocalypse NPCs v1** of **Northbourne**, later **RS Children**
-7. Could-haves: Player Spell Lighting, TB's Improved Dust Particles (512), Awesome Artifacts, Cutting Room Floor
-8. Zodra 1.7.99 ondersteund: Crash Logger, Scrambled Bugs, SRD + AOS 4.1.3
+2. **Wheeler** en **Quick Light** (controller-gemak)
+3. **Wait Your Turn**, **Wet and Cold** (of SPID-alternatief)
+4. Lichte animaties: **Animated Eating**, **Immersive Animated Looting**
+5. NPC-uiterlijk als laatste: Jarls-overhaul, **Modpocalypse NPCs v1** of **Northbourne**, later **RS Children**
+6. Could-haves: Player Spell Lighting, TB's Improved Dust Particles (512), Awesome Artifacts, Cutting Room Floor
+7. Zodra 1.7.99 ondersteund: Crash Logger, Scrambled Bugs, SRD + AOS 4.1.3
+
+---
+
+## Aandachtspunten
+
+Nog niet opgelost, alleen genoteerd:
+
+1. **Survival Mode Improved** verliest conflicten (rood min in Amethyst), waarschijnlijk van Starfrost. Nagaan of beide mods samen bedoeld zijn.
+2. **Realistic Armor Overhaul 2K** (5.3.3) toont een gele waarschuwing in Amethyst. De melding nog nalezen.
+3. **Argonian Retexture** is nog 4K; advies is 1K of 2K.
