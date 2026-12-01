@@ -125,7 +125,6 @@ _(nog leeg)_
 |---|---|---|
 | Bellyaches Animal and Creature Pack SSE | 1.2 | **Default Replacement** |
 | BellyAches HD Dragon Replacer | 1.4 | Niet het 8K/4K-pakket |
-| No More Blocky Faces | | Licht; let op bij een latere NPC-overhaul |
 
 ## 5.2 Followers
 
@@ -160,7 +159,7 @@ Volgorde van laag naar hoog:
 | Sleeves of Skyrim | 1.1 | Mouwen voor winterrealisme |
 | Cathedral Armory Patch (voor Sleeves) | 1 | Direct na Sleeves |
 | Unique Armors and Weapons Retexture SE (Xavbio) | 1.4.0 | **Half Res**, alle vanilla + **Install Everything** CC, Savior's Hide **Black** + **Pants and Sleeves – Cubemaps**, geen Open Helmets-patch, geen mod-addons |
-| NordwarUA's Realistic Armor Replacer | | Stormcloaks/Imperials realistischer |
+| Realistic Armor Overhaul | 2K | Stormcloaks/Imperials realistischer |
 | Rustic Clothing SE | 3.0 (2K-1K) | **Laatste** in de groep, zodat kleding van Rustic wint |
 
 ## 6.2 Gear & Equipment
