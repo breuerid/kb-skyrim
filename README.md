@@ -1,6 +1,31 @@
-# Skyrim load order for the Steam Deck
+# Dad Gaming: a Skyrim load order for the Steam Deck
 
-An immersive world with good gameplay, for short sessions (about 1.5 hours) on the Steam Deck.
+## Purpose
+
+This is a Skyrim load order for dad gaming: short sessions of about 1.5 hours, played by a busy father of young children. Even in one session you should be able to disappear into the world and come back having achieved something.
+
+Legacy of the Dragonborn is the backbone. Relic hunting for the museum gives every session a clear goal, and filling the displays gives motivation for the long run.
+
+The platform is the Steam Deck (SteamOS, Proton, Amethyst Mod Manager, Skyrim AE 1.7.99), so performance and controller play count for every choice.
+
+### Sources of inspiration
+
+We take ideas from these lists. We do not copy their mod lists or build a "lite" version of them.
+
+| Source | What it is | What we take from it |
+|---|---|---|
+| [Gate to Sovngarde](https://www.nexusmods.com/games/skyrimspecialedition/collections/qdurkx) | A large Nexus collection by JaySerpa, a total overhaul aimed at roleplay and immersion. It installs through Vortex or Wabbajack. Community variants such as *Gate To Sovngarde: Legacies* add Legacy of the Dragonborn. | Quest and adventure choices, and a believable, living world |
+| [Immersive & Pure](https://www.nexusmods.com/games/skyrimspecialedition/collections/qfftpq) | A Nexus collection by canliberk of roughly 500 mods: quests, new locations, followers, player homes and an open civil war. It is the version of *Immersive & Adult* without adult content. | Immersion, lore-friendliness and a living world |
+| [Tuxborn](https://github.com/Omni-guides/Tuxborn) | A Wabbajack modlist built for the Steam Deck and Linux, with a *Low-Deck* profile that targets 40 FPS on the Deck. | Performance settings and Deck-specific choices: INIs, texture sizes, frame limits |
+
+### Design principles
+
+Every mod and setting is checked against these principles.
+
+1. Every mod must work on the Steam Deck: acceptable performance, playable with the controller, and SKSE plugins built for 1.7.99.
+2. Prefer content that gives a session a goal, such as quests, relics and museum displays, over content that only adds grind.
+3. The game must always be able to pause. No mods that keep the game running while a menu is open.
+4. Immersive and lore-friendly, but without setups that need long preparation at the start of every session.
 
 ## Tools
 
