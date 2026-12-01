@@ -1,5 +1,11 @@
 # Skyrim load order voor Steam Deck
 
+## Tools
+
+- Amethyst Mod Manager
+
+## Load order
+
 1.1 Game & Engine Altering
 1.2 Settings
 2.1 Magic
