@@ -122,8 +122,8 @@ The layout follows *The Ancient Gamer's Modular Load Order Framework for Skyrim 
 
 | Mod | Version | Choices / notes |
 |---|---|---|
-| Survival Mode Improved SKSE | 1.7.0 | On top of the Creation *Survival Mode*; tune it mild in the menu |
-| Starfrost – A Survival Overhaul | 2.0.0 | Simonrim survival overhaul for the Creation *Survival Mode*, alongside Survival Mode Improved |
+| Survival Mode Improved SKSE | 1.7.0 | On top of the Creation *Survival Mode*; tune it mild in the menu. Loses conflicts to Starfrost on purpose |
+| Starfrost – A Survival Overhaul | 2.0.0 | Simonrim survival overhaul for the Creation *Survival Mode*. Builds on Survival Mode Improved: it holds the settings for that mod, so it wins their conflicts |
 
 ---
 
@@ -224,7 +224,7 @@ Textures for the **vanilla body** only (no CBBE/3BA/BodySlide/HDT).
 |---|---|---|
 | Superior Lore-Friendly Hair | N/A | **Rough**, **Performance (1K)** |
 | The Eyes of Beauty SSE | 1.2.1 | The option that replaces the vanilla eyes |
-| Argonian Retexture SE | 1.0 | Currently 4K → **1K/2K preferred** |
+| Argonian Retexture SE | 1.0 | Currently 4K → **1K/2K preferred**, see [#7](https://github.com/breuerid/kb-skyrim/issues/7) |
 | CoverKhajiits | 1.3 | **2K** |
 | Simply Skin – Female | 2.3 | |
 | Simply Skin – Male | 2.1 | |
@@ -248,7 +248,7 @@ Order from low to high:
 | Cathedral Armory | 3.21 | Including CC content where possible |
 | Sleeves of Skyrim | 1.1 | Sleeves for winter realism |
 | Unique Armors and Weapons Retexture SE (Xavbio) | 1.4.0 | **Half Res**, all vanilla + **Install Everything** CC, Savior's Hide **Black** + **Pants and Sleeves – Cubemaps**, no Open Helmets patch, no mod add-ons |
-| Realistic Armor Overhaul | 5.3.3 (2K) | More realistic Stormcloaks and Imperials |
+| Realistic Armor Overhaul | 5.3.3 (2K) | More realistic Stormcloaks and Imperials. Needs **SRD** (Sound Record Distributor), hence the yellow warning in Amethyst; SRD comes back once it supports 1.7.99 |
 | Rustic Clothing SE | 3.0 (2K-1K) | **Last** in the group, so that clothing from Rustic wins |
 
 ## 6.2 Gear & Equipment
@@ -329,7 +329,7 @@ _(still empty)_
 4. Light animations: **Animated Eating**, **Immersive Animated Looting**
 5. NPC appearance last: a Jarls overhaul, **Modpocalypse NPCs v1** or **Northbourne**, later **RS Children**
 6. Could-haves: Player Spell Lighting, TB's Improved Dust Particles (512), Awesome Artifacts, Cutting Room Floor
-7. Once 1.7.99 is supported: Crash Logger, Scrambled Bugs, SRD + AOS 4.1.3
+7. Once 1.7.99 is supported: Crash Logger, Scrambled Bugs, SRD (also needed by Realistic Armor Overhaul) + AOS 4.1.3
 
 ---
 
@@ -337,6 +337,5 @@ _(still empty)_
 
 Not solved yet, only noted:
 
-1. **Survival Mode Improved** loses conflicts (red minus in Amethyst), probably to Starfrost. Check whether the two mods are meant to be used together.
-2. **Realistic Armor Overhaul 2K** (5.3.3) shows a yellow warning in Amethyst. Still need to read the message.
-3. **Argonian Retexture** is still 4K; the advice is 1K or 2K.
+1. **Argonian Retexture** is still 4K; the advice is 1K or 2K. No 1K/2K version found yet: see [#7](https://github.com/breuerid/kb-skyrim/issues/7).
+2. **Legacy of the Dragonborn:** test the FPS in the museum.
