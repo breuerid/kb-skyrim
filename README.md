@@ -25,6 +25,55 @@ Immersieve wereld met goede gameplay, voor korte sessies (± 1,5 uur) op de Stea
 
 ---
 
+## Lay-out
+
+Elke mod staat in een groep, en de groepen hebben een vaste nummering. Module 1 laadt als eerste (laagste prioriteit), module 9 als laatste en wint alles. In Amethyst heten de groepen zoals in de kolom *Naam in Amethyst*.
+
+| Module | Groep | Naam in Amethyst | Wat hoort erin |
+|---|---|---|---|
+| **1. Fundament** | 1.1 | Game & Engine Altering | SKSE, Address Library, Engine Fixes, USSEP/UCCP, frameworks (SPID, KID, BOS, PapyrusUtil, SkyPatcher), bugfixes, UI-basis (SkyUI, I4) |
+| | 1.2 | Settings | Instel- en survivalsysteem-mods (Survival Mode Improved, Starfrost) |
+| **2. Karakter & verhaal** | 2.1 | Magic | Magie-overhauls (Mysticism) |
+| | 2.2 | Enchanting | Betoveren |
+| | 2.3 | Perks | Perk-overhauls (Adamant) |
+| | 2.4 | Quests | Questmods (Legacy of the Dragonborn) |
+| **3. Wereld & sfeer** | 3.1 | Core Graphics | Basis-modellen en -textures (SMIM, Skyland Bits and Bobs) |
+| | 3.2 | Bob Ross | Landschap: bergen, flora, gras, landschapstextures, wegen, water |
+| | 3.3 | Weather & Lighting | Weer, licht, vuur, rook |
+| | 3.4 | Audio | Geluid (eigen toevoeging) |
+| **4. Locaties** | 4.1 | Places | Steden, dorpen, nieuwe locaties |
+| | 4.2 | Player Homes | Spelerhuizen |
+| | 4.3 | Maps | Kaarten |
+| **5. Personages** | 5.1 | NPC | NPC-uiterlijk, dieren, wezens, draken |
+| | 5.2 | Followers | Volgers |
+| | 5.3 | Body & Beauty | Huid, haar, ogen, rassen (alleen vanilla lichaam) |
+| | 5.4 | Skeleton / Ragdoll | Skelet en ragdoll |
+| | 5.5 | Idles & Animations | Animaties |
+| **6. Uitrusting** | 6.1 | Weapons, Armor & Clothing | Wapens, harnassen, kleding |
+| | 6.2 | Gear & Equipment | Mantels, tassen, uitrusting (Winter Is Coming) |
+| **7. Gameplay** | 7.1 | Gameplay Tweaks & Systems | Gevechten en systemen (Smilodon) |
+| | 7.2 | Crafting | Crafting en koken (Gourmet, Crafting Categories) |
+| | 7.3 | Alternate Start | Alternate Start |
+| **8. AI & dialoog** | 8.1 | AI | AI-overhauls (Immersive Citizens) |
+| | 8.2 | Dialogue & Conversations | Dialoogmods |
+| **9. Patches** | 9 | Patches | Alle compatibiliteitspatches, altijd als laatste |
+
+### Vuistregels
+
+- Een patch hoort in 9, ook als hij bij een mod uit een andere module hoort. Zo wint hij altijd.
+- Een NPC-overhaul (of de patch ervoor) moet na de AI-mods laden, anders krijgen NPC's zwarte gezichten. Zet die patch daarom in 9.
+- Een mod zonder groep in Amethyst wijst op een vergeten stap: ken altijd een groep toe.
+
+### Bron
+
+De indeling volgt *The Ancient Gamer's Modular Load Order Framework for Skyrim on Xbox*, met drie aanpassingen voor de Steam Deck:
+
+- De cheatmodule uit het origineel vervalt, dus module 8 begint bij AI (8.1).
+- 3.4 Audio is een eigen toevoeging.
+- Weapons, Armor en Clothing zijn samengevoegd tot één groep (6.1). Gear & Equipment blijft apart (6.2).
+
+---
+
 ## 1.1 Game & Engine Altering
 
 | Mod | Versie | Keuzes / opmerkingen |
@@ -50,6 +99,8 @@ Immersieve wereld met goede gameplay, voor korte sessies (± 1,5 uur) op de Stea
 |---|---|---|
 | Survival Mode Improved SKSE | 1.7.0 | Op de Creation *Survival Mode*; mild afstellen in het menu |
 | Starfrost – A Survival Overhaul | 2.0.0 | Simonrim-survivaloverhaul voor de Creation *Survival Mode*, naast Survival Mode Improved |
+
+---
 
 ## 2.1 Magic
 
@@ -82,9 +133,9 @@ _(nog leeg)_
 | SMIM SE | 2-08 | **Lite (Same as XBox One Lite)**. Geen Farming CC-patch tenzij je die Creation hebt |
 | Skyland Bits and Bobs – Performance | 1.91 | |
 
-## 3.2 Bob Ross (landschap)
+## 3.2 Bob Ross
 
-Volgorde van laag naar hoog (hoogste wint):
+Landschap. Volgorde van laag naar hoog (hoogste wint):
 
 | Mod | Versie | Keuzes / opmerkingen |
 |---|---|---|
@@ -115,7 +166,15 @@ Volgorde van laag naar hoog (hoogste wint):
 
 ---
 
-## 4.1 Places · 4.2 Player Homes · 4.3 Maps
+## 4.1 Places
+
+_(nog leeg)_
+
+## 4.2 Player Homes
+
+_(nog leeg)_
+
+## 4.3 Maps
 
 _(nog leeg)_
 
@@ -145,7 +204,11 @@ Alleen textures voor het **vanilla lichaam** (geen CBBE/3BA/BodySlide/HDT).
 | Simply Skin – Female | 2.3 | |
 | Simply Skin – Male | 2.1 | |
 
-## 5.4 Skeleton / Ragdoll · 5.5 Idle & Animations
+## 5.4 Skeleton / Ragdoll
+
+_(nog leeg)_
+
+## 5.5 Idles & Animations
 
 _(nog leeg)_
 
@@ -165,11 +228,11 @@ Volgorde van laag naar hoog:
 
 ## 6.2 Gear & Equipment
 
-_(gepland: Winter Is Coming)_
+_(nog leeg)_ Gepland: Winter Is Coming (zie de wensenlijst).
 
 ---
 
-## 7.1 Gameplay tweaks & system
+## 7.1 Gameplay Tweaks & Systems
 
 | Mod | Versie | Keuzes / opmerkingen |
 |---|---|---|
@@ -196,13 +259,13 @@ _(gepland: Winter Is Coming)_
 |---|---|---|
 | Immersive Citizens – AI Overhaul AE | 0.4.0.2 | Een NPC-overhaul (of patch) moet hierna laden, anders zwarte gezichten |
 
-## 8.2 Dialogue and Conversations
+## 8.2 Dialogue & Conversations
 
 _(nog leeg)_
 
 ---
 
-## 9. Patches
+## 9 Patches
 
 | Mod | Versie | Keuzes / opmerkingen |
 |---|---|---|
