@@ -321,6 +321,7 @@ _(open, decide before the freeze: [#10](https://github.com/breuerid/kb-skyrim/is
 | WSCO / WICO | Outdated, UNP, many patches |
 | High Poly Head NPC overhauls (Bijin, Pandorable, HPNPC) | Heavy, extra requirements |
 | Book of Silence | Doesn't cover the CC content |
+| Completionist | Overlaps with The Curator's Companion; one museum tracker is enough |
 
 ---
 
@@ -332,12 +333,14 @@ Candidates, not commitments. Ordered by phase first, then by preference ([ADR-00
 
 1. Recheck the mods rejected for 1.7.99 against 1.7.104, Crash Logger first: [#15](https://github.com/breuerid/kb-skyrim/issues/15). If Scrambled Bugs works, reinstall Adamant with *Scrambled Bugs Settings*
 2. Decide 2.2 Enchanting ([#9](https://github.com/breuerid/kb-skyrim/issues/9)) and 8.2 Dialogue & Conversations ([#10](https://github.com/breuerid/kb-skyrim/issues/10))
-3. **Wet and Cold** (or a SPID alternative) and **Wait Your Turn**
-4. **Awesome Artifacts** and **Cutting Room Floor**. Check for Legacy patches first
-5. Decide 5.2 Followers ([#12](https://github.com/breuerid/kb-skyrim/issues/12)) and 6.2 Gear & Equipment ([#13](https://github.com/breuerid/kb-skyrim/issues/13))
-6. Places (4.1): **Spaghetti's Cities AIO**, **Spaghetti's Towns AIO** and the *Lite* variants of **JK's interiors**. Rerun the official Legacy patches afterwards: page 7 has patches for five JK's interiors. Each stays only if Solitude and Whiterun hold 40 FPS on a test save and the museum entrance next to the Blue Palace stays clear. If not, it moves to *Deliberately not used*
-7. NPC appearance: a Jarls overhaul, **Modpocalypse NPCs v1** or **Northbourne**, then **RS Children**. Their patches go in 9
-8. LOD ([#14](https://github.com/breuerid/kb-skyrim/issues/14)), last, because it has to be regenerated after every mod that changes the world
+3. Legacy add-ons ([research](docs/research/legacy-of-the-dragonborn-complementary-mods.md)): **The Curator's Companion** and **Legacy Of The Dragonborn - Mark Items** in 2.4, **Relic Hunter - Guildmaster Start** in 7.3, the **Creation Club Patch Hub** in 9 after the official patches. Leave moreHUD out of TCC until it supports 1.7.104
+4. **The Forgotten City** (Nexus 1.8, clean its 7 ITMs in SSEEdit) and **Wyrmstooth** (Nexus 1.20.3, keep the default start after *Way of the Voice*) in 2.4. Their Azurite weather patches go in 9. Then rerun the official Legacy patches and tick both on page 5 (Quest Displays). Each stays only if it holds the FPS target on the Deck: 40 FPS on the Wyrmstooth island and in the Forgotten City. If not, it moves to *Deliberately not used*
+5. **Cutting Room Floor**; the official Legacy patches cover it. **Awesome Artifacts** only if the official Legacy patches FOMOD offers an option for it; its own Legacy patch dates from 2023, before Legacy 6. No option means it moves to *Next playthrough*
+6. **Wet and Cold** (or a SPID alternative) and **Wait Your Turn**
+7. Decide 5.2 Followers ([#12](https://github.com/breuerid/kb-skyrim/issues/12)) and 6.2 Gear & Equipment ([#13](https://github.com/breuerid/kb-skyrim/issues/13))
+8. Places (4.1): **Spaghetti's Cities AIO**, **Spaghetti's Towns AIO** and the *Lite* variants of **JK's interiors**. Rerun the official Legacy patches afterwards: page 7 has patches for five JK's interiors. Each stays only if Solitude and Whiterun hold 40 FPS on a test save and the museum entrance next to the Blue Palace stays clear. If not, it moves to *Deliberately not used*
+9. NPC appearance: a Jarls overhaul, **Modpocalypse NPCs v1** or **Northbourne**, then **RS Children**. Their patches go in 9
+10. LOD ([#14](https://github.com/breuerid/kb-skyrim/issues/14)), last, because it has to be regenerated after every mod that changes the world
 
 ### After the freeze
 
@@ -348,15 +351,18 @@ Save-safe only, checked per mod.
 3. A map mod (4.3)
 4. Could-haves: Player Spell Lighting, TB's Improved Dust Particles (512)
 5. **Winter Is Coming – Cloaks** (6.2) + *Detailed NPCs – Winter is Coming for NPCs (SPID)*, if [#13](https://github.com/breuerid/kb-skyrim/issues/13) allows it. Check for a Survival Mode patch for warmth
-6. Standalone new locations (4.1), each checked for save-safety and for new unique items: those are only allowed when Legacy has a display for them. Candidates: **Old Hroldan Ruins**, **Unmarked Locations Pack AIO**, **Explore Skyrim**
+6. Legacy textures, after the museum FPS test: the **2K-1K** file of *Legacy of the Dragonborn 4K-2K - Cleaned and Upscaled Textures* (Nexus 84058) and **Legacy of The Dragonborn - Cube Maps Fixed**. Neither states support for Legacy 6, so check the museum on a test save
+7. Standalone new locations (4.1), each checked for save-safety and for new unique items: those are only allowed when Legacy has a display for them. Candidates: **Old Hroldan Ruins**, **Unmarked Locations Pack AIO**, **Explore Skyrim**
 
 ### Waiting for 1.7.104 support
 
-Whatever [#15](https://github.com/breuerid/kb-skyrim/issues/15) finds unsupported. For now: Crash Logger, Scrambled Bugs, SRD (also needed by Realistic Armor Overhaul) + AOS 4.1.3.
+Whatever [#15](https://github.com/breuerid/kb-skyrim/issues/15) finds unsupported. For now: Crash Logger, Scrambled Bugs, SRD (also needed by Realistic Armor Overhaul) + AOS 4.1.3, moreHUD SE (shows The Curator's Companion icons in the world).
 
 ### Next playthrough
 
-_(empty)_ Mods that aren't save-safe and come up after the freeze.
+Mods that aren't save-safe and come up after the freeze, or need a new game and wait for the next one.
+
+1. Quest mods with Legacy displays: Falskaar, Helgen Reborn, Clockwork, Moon and Star, Zim's Immersive Artifacts, Legacy of the Dragonborn - Hall of Forgotten ([research](docs/research/legacy-of-the-dragonborn-complementary-mods.md))
 
 ---
 

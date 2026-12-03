@@ -51,6 +51,12 @@ _Avoid_: still empty
 A group that has no mods yet and whose content is not decided.
 _Avoid_: still empty
 
+### Museum
+
+**Display**:
+A place in the Legacy of the Dragonborn museum that holds one specific item.
+_Avoid_: showcase, slot
+
 ### Playing
 
 **Playthrough**:
