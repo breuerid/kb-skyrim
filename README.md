@@ -27,6 +27,10 @@ Every mod and setting is checked against these principles.
 3. The game must always be able to pause. No mods that keep the game running while a menu is open.
 4. Immersive and lore-friendly, but without setups that need long preparation at the start of every session.
 
+### Decisions and terms
+
+Decisions are recorded as ADRs in [docs/adr](docs/adr/), and terms in [GLOSSARY.md](GLOSSARY.md). We build the load order until David declares the freeze. Then the playthrough starts, and only save-safe changes go in ([ADR-0001](docs/adr/0001-freeze-before-the-playthrough.md)).
+
 ## Tools
 
 - Amethyst Mod Manager
@@ -43,7 +47,7 @@ Every mod and setting is checked against these principles.
 1. **Check every SKSE plugin for 1.7.99 first.** Only 1.6.1170 or 1.7.104 listed? Don't install it, or wait.
 2. **Add a few mods at a time**, launch the game, and only then continue. An SKSE error message names the `.dll` that failed.
 3. **Steam updates:** Skyrim → Properties → Updates → *Only update this game when I launch it*. After an update, update SKSE and Engine Fixes first.
-4. **No ENB, Community Shaders, parallax, CPM depth or PBR** on the Deck. Choose 1K/2K textures.
+4. **No ENB, Community Shaders, parallax, CPM depth or PBR** on the Deck. Textures 1K, at most 2K ([ADR-0004](docs/adr/0004-graphics-budget-for-the-deck.md)).
 5. **Start a new game** after adding gameplay, AI, quest or NPC mods.
 6. **Test locations:** a cave (Bleak Falls Barrow), Whiterun at night, the Bannered Mare, and a forest with grass.
 7. **Deck frame limit:** 40 FPS (30 in heavy places such as a museum).
@@ -71,7 +75,7 @@ Every mod sits in a group, and the groups have a fixed numbering. Module 1 loads
 | | 4.3 | Maps | Maps |
 | **5. Characters** | 5.1 | NPC | NPC appearance, animals, creatures, dragons |
 | | 5.2 | Followers | Followers |
-| | 5.3 | Body & Beauty | Skin, hair, eyes, races (vanilla body only) |
+| | 5.3 | Body & Beauty | Skin, hair, eyes, races, body |
 | | 5.4 | Skeleton / Ragdoll | Skeleton and ragdoll |
 | | 5.5 | Idles & Animations | Animations |
 | **6. Equipment** | 6.1 | Weapons, Armor & Clothing | Weapons, armor, clothing |
@@ -85,7 +89,7 @@ Every mod sits in a group, and the groups have a fixed numbering. Module 1 loads
 
 ### Rules of thumb
 
-- A patch goes in 9, even when it belongs to a mod from another module. That way it always wins.
+- A patch goes in 9, even when it belongs to a mod from another module. That way it always wins file conflicts. Record conflicts follow the plugin order, see [#16](https://github.com/breuerid/kb-skyrim/issues/16).
 - An NPC overhaul (or its patch) must load after the AI mods, otherwise NPCs get black faces. So put that patch in 9.
 - A mod without a group in Amethyst points to a forgotten step: always assign a group.
 
@@ -135,7 +139,7 @@ The layout follows *The Ancient Gamer's Modular Load Order Framework for Skyrim 
 
 ## 2.2 Enchanting
 
-_(still empty)_
+_(open, decide before the freeze: [#9](https://github.com/breuerid/kb-skyrim/issues/9))_
 
 ## 2.3 Perks
 
@@ -193,15 +197,15 @@ Landscape. Order from low to high (highest wins):
 
 ## 4.1 Places
 
-_(still empty)_
+_(open: [#11](https://github.com/breuerid/kb-skyrim/issues/11))_
 
 ## 4.2 Player Homes
 
-_(still empty)_
+_(empty by choice)_ The Legacy Safehouse is the player home ([ADR-0002](docs/adr/0002-legacy-of-the-dragonborn-is-the-backbone.md)).
 
 ## 4.3 Maps
 
-_(still empty)_
+_(empty for now)_ Gets a map mod after the freeze (see the wish list).
 
 ---
 
@@ -214,11 +218,11 @@ _(still empty)_
 
 ## 5.2 Followers
 
-_(still empty)_
+_(open: [#12](https://github.com/breuerid/kb-skyrim/issues/12))_
 
 ## 5.3 Body & Beauty
 
-Textures for the **vanilla body** only (no CBBE/3BA/BodySlide/HDT).
+Vanilla body for now. Another body is allowed when it's useful or needed.
 
 | Mod | Version | Choices / notes |
 |---|---|---|
@@ -231,11 +235,11 @@ Textures for the **vanilla body** only (no CBBE/3BA/BodySlide/HDT).
 
 ## 5.4 Skeleton / Ragdoll
 
-_(still empty)_
+_(empty by choice)_ Unless an animation mod in 5.5 needs XPMSSE.
 
 ## 5.5 Idles & Animations
 
-_(still empty)_
+_(empty for now)_ Gets Animated Eating and Immersive Animated Looting (see the wish list).
 
 ---
 
@@ -253,7 +257,7 @@ Order from low to high:
 
 ## 6.2 Gear & Equipment
 
-_(still empty)_ Planned: Winter Is Coming (see the wish list).
+_(open: [#13](https://github.com/breuerid/kb-skyrim/issues/13))_ Candidate: Winter Is Coming.
 
 ---
 
@@ -286,7 +290,7 @@ _(still empty)_ Planned: Winter Is Coming (see the wish list).
 
 ## 8.2 Dialogue & Conversations
 
-_(still empty)_
+_(open, decide before the freeze: [#10](https://github.com/breuerid/kb-skyrim/issues/10))_
 
 ---
 
@@ -312,8 +316,7 @@ _(still empty)_
 | Lux, ELFX, RLO | Lux is for ENB, ELFX is no longer maintained, RLO clashes with Azurite |
 | Window Shadows (RT) | FPS; flickers with the full Relighting |
 | ENB, Community Shaders, parallax, PBR | Too heavy for the Deck |
-| DynDOLOD | Too heavy and complex |
-| Skyrim Souls | Menus must be able to pause the game (kids 🙂) |
+| Skyrim Souls | Menus must be able to pause the game (kids 🙂), see [ADR-0005](docs/adr/0005-the-game-must-always-pause.md) |
 | Fluffworks, 4K/8K packages | FPS |
 | WSCO / WICO | Outdated, UNP, many patches |
 | High Poly Head NPC overhauls (Bijin, Pandorable, HPNPC) | Heavy, extra requirements |
@@ -321,15 +324,37 @@ _(still empty)_
 
 ---
 
-## Wish list (in order)
+## Wish list
 
-1. **Winter Is Coming – Cloaks** (6.2) + *Detailed NPCs – Winter is Coming for NPCs (SPID)*. Check for a Survival Mode patch for warmth
-2. **Wheeler** and **Quick Light** (controller convenience)
-3. **Wait Your Turn**, **Wet and Cold** (or a SPID alternative)
-4. Light animations: **Animated Eating**, **Immersive Animated Looting**
-5. NPC appearance last: a Jarls overhaul, **Modpocalypse NPCs v1** or **Northbourne**, later **RS Children**
-6. Could-haves: Player Spell Lighting, TB's Improved Dust Particles (512), Awesome Artifacts, Cutting Room Floor
-7. Once 1.7.99 is supported: Crash Logger, Scrambled Bugs, SRD (also needed by Realistic Armor Overhaul) + AOS 4.1.3
+Candidates, not commitments. Ordered by phase first, then by preference ([ADR-0001](docs/adr/0001-freeze-before-the-playthrough.md)).
+
+### Before the freeze
+
+1. Recheck the mods rejected for 1.7.99 against 1.7.104, Crash Logger first: [#15](https://github.com/breuerid/kb-skyrim/issues/15). If Scrambled Bugs works, reinstall Adamant with *Scrambled Bugs Settings*
+2. Decide 2.2 Enchanting ([#9](https://github.com/breuerid/kb-skyrim/issues/9)) and 8.2 Dialogue & Conversations ([#10](https://github.com/breuerid/kb-skyrim/issues/10))
+3. **Wet and Cold** (or a SPID alternative) and **Wait Your Turn**
+4. **Awesome Artifacts** and **Cutting Room Floor**. Check for Legacy patches first
+5. Decide 4.1 Places ([#11](https://github.com/breuerid/kb-skyrim/issues/11)), 5.2 Followers ([#12](https://github.com/breuerid/kb-skyrim/issues/12)) and 6.2 Gear & Equipment ([#13](https://github.com/breuerid/kb-skyrim/issues/13))
+6. NPC appearance: a Jarls overhaul, **Modpocalypse NPCs v1** or **Northbourne**, then **RS Children**. Their patches go in 9
+7. LOD ([#14](https://github.com/breuerid/kb-skyrim/issues/14)), last, because it has to be regenerated after every mod that changes the world
+
+### After the freeze
+
+Save-safe only, checked per mod.
+
+1. **Wheeler** and **Quick Light** (controller convenience)
+2. Light animations (5.5): **Animated Eating**, **Immersive Animated Looting**
+3. A map mod (4.3)
+4. Could-haves: Player Spell Lighting, TB's Improved Dust Particles (512)
+5. **Winter Is Coming – Cloaks** (6.2) + *Detailed NPCs – Winter is Coming for NPCs (SPID)*, if [#13](https://github.com/breuerid/kb-skyrim/issues/13) allows it. Check for a Survival Mode patch for warmth
+
+### Waiting for 1.7.104 support
+
+Whatever [#15](https://github.com/breuerid/kb-skyrim/issues/15) finds unsupported. For now: Crash Logger, Scrambled Bugs, SRD (also needed by Realistic Armor Overhaul) + AOS 4.1.3.
+
+### Next playthrough
+
+_(empty)_ Mods that aren't save-safe and come up after the freeze.
 
 ---
 
