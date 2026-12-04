@@ -6,7 +6,7 @@ This is a Skyrim load order for dad gaming: short sessions of about 1.5 hours, p
 
 Legacy of the Dragonborn is the backbone. Relic hunting for the museum gives every session a clear goal, and filling the displays gives motivation for the long run.
 
-The platform is the Steam Deck (SteamOS, Proton, Amethyst Mod Manager, Skyrim AE 1.7.99), so performance and controller play count for every choice.
+The platform is the Steam Deck (SteamOS, Proton, Amethyst Mod Manager, Skyrim AE 1.7.104), so performance and controller play count for every choice.
 
 ### Sources of inspiration
 
@@ -22,7 +22,7 @@ We take ideas from these lists. We do not copy their mod lists or build a "lite"
 
 Every mod and setting is checked against these principles.
 
-1. Every mod must work on the Steam Deck: acceptable performance, playable with the controller, and SKSE plugins built for 1.7.99.
+1. Every mod must work on the Steam Deck: acceptable performance, playable with the controller, and SKSE plugins built for 1.7.104.
 2. Prefer content that gives a session a goal, such as quests, relics and museum displays, over content that only adds grind.
 3. The game must always be able to pause. No mods that keep the game running while a menu is open.
 4. Immersive and lore-friendly, but without setups that need long preparation at the start of every session.
@@ -34,7 +34,7 @@ Decisions are recorded as ADRs in [docs/adr](docs/adr/), and terms in [GLOSSARY.
 ## Tools
 
 - Amethyst Mod Manager
-- Skyrim AE **1.7.99** · SKSE **2.3.1**
+- Skyrim AE **1.7.104** · SKSE **2.3.1** ([ADR-0007](docs/adr/0007-pinned-to-skyrim-ae-1-7-104.md))
 
 > **How the order works in Amethyst:** the **highest priority number wins** a conflict.
 > Look at the numbers, not at top or bottom on the screen (that depends on the sort order).
@@ -44,7 +44,7 @@ Decisions are recorded as ADRs in [docs/adr](docs/adr/), and terms in [GLOSSARY.
 
 ## Golden rules
 
-1. **Check every SKSE plugin for 1.7.99 first.** Only 1.6.1170 or 1.7.104 listed? Don't install it, or wait.
+1. **Check every SKSE plugin for 1.7.104 first.** Only another version listed, such as 1.6.1170? Don't install it, or wait.
 2. **Add a few mods at a time**, launch the game, and only then continue. An SKSE error message names the `.dll` that failed.
 3. **Steam updates:** Skyrim → Properties → Updates → *Only update this game when I launch it*. After an update, update SKSE and Engine Fixes first.
 4. **No ENB, Community Shaders, parallax, CPM depth or PBR** on the Deck. Textures 1K, at most 2K ([ADR-0004](docs/adr/0004-graphics-budget-for-the-deck.md)).
@@ -252,7 +252,7 @@ Order from low to high:
 | Cathedral Armory | 3.21 | Including CC content where possible |
 | Sleeves of Skyrim | 1.1 | Sleeves for winter realism |
 | Unique Armors and Weapons Retexture SE (Xavbio) | 1.4.0 | **Half Res**, all vanilla + **Install Everything** CC, Savior's Hide **Black** + **Pants and Sleeves – Cubemaps**, no Open Helmets patch, no mod add-ons |
-| Realistic Armor Overhaul | 5.3.3 (2K) | More realistic Stormcloaks and Imperials. Needs **SRD** (Sound Record Distributor), hence the yellow warning in Amethyst; SRD comes back once it supports 1.7.99 |
+| Realistic Armor Overhaul | 5.3.3 (2K) | More realistic Stormcloaks and Imperials. Needs **SRD** (Sound Record Distributor), hence the yellow warning in Amethyst; SRD comes back once it supports 1.7.104 |
 | Rustic Clothing SE | 3.0 (2K-1K) | **Last** in the group, so that clothing from Rustic wins |
 
 ## 6.2 Gear & Equipment
