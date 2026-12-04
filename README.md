@@ -38,7 +38,7 @@ Decisions are recorded as ADRs in [docs/adr](docs/adr/), and terms in [GLOSSARY.
 
 > **How the order works in Amethyst:** the **highest priority number wins** a conflict.
 > Look at the numbers, not at top or bottom on the screen (that depends on the sort order).
-> Green plus = wins a conflict, red minus = loses. After every change: ***Plug-ins sorteren*** (Sort plugins).
+> Green plus = wins a conflict, red minus = loses. After every change: ***Plug-ins sorteren*** (Sort plugins), then deploy. Never *Sync* ([ADR-0003](docs/adr/0003-modular-layout-with-patches-last.md)).
 
 ---
 
@@ -89,8 +89,8 @@ Every mod sits in a group, and the groups have a fixed numbering. Module 1 loads
 
 ### Rules of thumb
 
-- A patch goes in 9, even when it belongs to a mod from another module. That way it always wins file conflicts. Record conflicts follow the plugin order, see [#16](https://github.com/breuerid/kb-skyrim/issues/16).
-- An NPC overhaul (or its patch) must load after the AI mods, otherwise NPCs get black faces. So put that patch in 9.
+- A patch goes in 9, even when it belongs to a mod from another module. That way it always wins file conflicts. Record conflicts follow the plugin order, which LOOT sets: a patch loads after its masters, and other cases get a *Plugin Rules* entry ([ADR-0003](docs/adr/0003-modular-layout-with-patches-last.md)).
+- An NPC overhaul (or its patch) must load after the AI mods, otherwise NPCs get black faces. So put that patch in 9 for the files, and its plugin in the LOOT group `NPC Appearance` for the records ([ADR-0003](docs/adr/0003-modular-layout-with-patches-last.md)).
 - A mod without a group in Amethyst points to a forgotten step: always assign a group.
 
 ### Source
