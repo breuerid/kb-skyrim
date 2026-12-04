@@ -197,7 +197,7 @@ Landscape. Order from low to high (highest wins):
 
 ## 4.1 Places
 
-_(open: [#11](https://github.com/breuerid/kb-skyrim/issues/11))_
+_(fill before the freeze: [#11](https://github.com/breuerid/kb-skyrim/issues/11))_ Light city and town mods go in before the freeze, standalone new locations after it. The candidates are on the wish list; the evidence is in the [research note](docs/research/places-candidates.md).
 
 ## 4.2 Player Homes
 
@@ -334,9 +334,10 @@ Candidates, not commitments. Ordered by phase first, then by preference ([ADR-00
 2. Decide 2.2 Enchanting ([#9](https://github.com/breuerid/kb-skyrim/issues/9)) and 8.2 Dialogue & Conversations ([#10](https://github.com/breuerid/kb-skyrim/issues/10))
 3. **Wet and Cold** (or a SPID alternative) and **Wait Your Turn**
 4. **Awesome Artifacts** and **Cutting Room Floor**. Check for Legacy patches first
-5. Decide 4.1 Places ([#11](https://github.com/breuerid/kb-skyrim/issues/11)), 5.2 Followers ([#12](https://github.com/breuerid/kb-skyrim/issues/12)) and 6.2 Gear & Equipment ([#13](https://github.com/breuerid/kb-skyrim/issues/13))
-6. NPC appearance: a Jarls overhaul, **Modpocalypse NPCs v1** or **Northbourne**, then **RS Children**. Their patches go in 9
-7. LOD ([#14](https://github.com/breuerid/kb-skyrim/issues/14)), last, because it has to be regenerated after every mod that changes the world
+5. Decide 5.2 Followers ([#12](https://github.com/breuerid/kb-skyrim/issues/12)) and 6.2 Gear & Equipment ([#13](https://github.com/breuerid/kb-skyrim/issues/13))
+6. Places (4.1): **Spaghetti's Cities AIO**, **Spaghetti's Towns AIO** and the *Lite* variants of **JK's interiors**. Rerun the official Legacy patches afterwards: page 7 has patches for five JK's interiors. Each stays only if Solitude and Whiterun hold 40 FPS on a test save and the museum entrance next to the Blue Palace stays clear. If not, it moves to *Deliberately not used*
+7. NPC appearance: a Jarls overhaul, **Modpocalypse NPCs v1** or **Northbourne**, then **RS Children**. Their patches go in 9
+8. LOD ([#14](https://github.com/breuerid/kb-skyrim/issues/14)), last, because it has to be regenerated after every mod that changes the world
 
 ### After the freeze
 
@@ -347,6 +348,7 @@ Save-safe only, checked per mod.
 3. A map mod (4.3)
 4. Could-haves: Player Spell Lighting, TB's Improved Dust Particles (512)
 5. **Winter Is Coming – Cloaks** (6.2) + *Detailed NPCs – Winter is Coming for NPCs (SPID)*, if [#13](https://github.com/breuerid/kb-skyrim/issues/13) allows it. Check for a Survival Mode patch for warmth
+6. Standalone new locations (4.1), each checked for save-safety and for new unique items: those are only allowed when Legacy has a display for them. Candidates: **Old Hroldan Ruins**, **Unmarked Locations Pack AIO**, **Explore Skyrim**
 
 ### Waiting for 1.7.104 support
 
