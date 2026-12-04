@@ -228,7 +228,7 @@ Vanilla body for now. Another body is allowed when it's useful or needed.
 |---|---|---|
 | Superior Lore-Friendly Hair | N/A | **Rough**, **Performance (1K)** |
 | The Eyes of Beauty SSE | 1.2.1 | The option that replaces the vanilla eyes |
-| Argonian Retexture SE | 1.0 | Currently 4K → **1K/2K preferred**, see [#7](https://github.com/breuerid/kb-skyrim/issues/7) |
+| Argonian Retexture SE | 1.0 | 4K on purpose: about 60 MB, and no cheaper alternative of good quality was found ([#7](https://github.com/breuerid/kb-skyrim/issues/7), [ADR-0004](docs/adr/0004-graphics-budget-for-the-deck.md)) |
 | CoverKhajiits | 1.3 | **2K** |
 | Simply Skin – Female | 2.3 | |
 | Simply Skin – Male | 2.1 | |
@@ -370,5 +370,4 @@ Mods that aren't save-safe and come up after the freeze, or need a new game and 
 
 Not solved yet, only noted:
 
-1. **Argonian Retexture** is still 4K; the advice is 1K or 2K. No 1K/2K version found yet: see [#7](https://github.com/breuerid/kb-skyrim/issues/7).
-2. **Legacy of the Dragonborn:** test the FPS in the museum.
+1. **Legacy of the Dragonborn:** test the FPS in the museum.
